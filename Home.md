@@ -1,0 +1,2 @@
+Welcome to the Garage_Device wiki!
+The garage device is a device that allows the user to set a distance and help the user park their car in the exact spot every time. This device should be easy to install and operate.
